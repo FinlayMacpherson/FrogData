@@ -60,3 +60,6 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+"Could also add a function to let someone running the script select from a list of species"
+"And add more data options for the data table"
